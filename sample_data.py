@@ -1,4 +1,3 @@
-"""Generate a reproducible, realistic sample dataset (12 weeks of tasks)."""
 import random
 from datetime import datetime, timedelta
 
