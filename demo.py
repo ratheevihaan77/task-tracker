@@ -1,4 +1,3 @@
-"""Scripted end-to-end demonstration (works on a temporary copy of the data)."""
 import shutil
 import tempfile
 from pathlib import Path
@@ -13,7 +12,6 @@ def step(title):
 
 
 def attempt(label, func):
-    """Run func; show success output or the handled error message."""
     try:
         result = func()
         print(f"[OK]    {label}")
